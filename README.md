@@ -45,7 +45,9 @@ assignment-3-chengchuang-yunjin/
 │   ├── tabbit-research-prompt.md
 │   └── trae-prompts.md
 ├── qa/
-│   └── 桌面与手机截图
+│   ├── 桌面与手机验收截图
+│   ├── trae-final-iteration.md
+│   └── trae-process/（TRAE 真实过程截图）
 └── site/
     ├── index.html
     ├── collections.html
@@ -94,6 +96,15 @@ http://127.0.0.1:4173/index.html
 
 验收截图保存在 `qa/`。
 
+## TRAE 真实开发过程
+
+- 本机使用官方签名安装包安装 **TRAE CN 3.4.44**，登录后打开本项目并创建、信任本地工作目录。
+- 在 TRAE Agent 中实际运行最终迭代任务：补齐 5 页 `canonical`、Open Graph、Twitter Card；在首页加入 Organization 与 WebSite JSON-LD；增强 Contact 状态区的 `aria-atomic` 与显示顺序。
+- TRAE 实际读取 12 个文件、编辑 6 个源码文件、生成最终迭代记录，并使用内置 Browser Use Agent 在本地站点验证首页资源、Contact 预填、必填校验、Copy brief 与 Prepare email。
+- 真实任务输入见 `qa/trae-process/02-trae-final-iteration-prompt.png`；TRAE 输出的逐项记录见 `qa/trae-final-iteration.md`；过程截图见 `qa/trae-process/01` 至 `12`。
+- 独立复核结果：5 页元数据与首页 JSON-LD 全部通过；5 页 × 4 视口共 20/20 无横向溢出、无坏图、无控制台错误；25 个页面图片引用均加载成功，自托管字体均生效；Contact 的预填、必填校验、Copy brief、剪贴板和 Prepare email 状态均通过。
+- 上述改动随后由课程交付流程推送到 GitHub 并重新部署到线上地址。
+
 ## 在线部署
 
 - 站点已发布至 GitHub Pages：https://view796.github.io/chengchuang-yunjin-site/
@@ -104,8 +115,7 @@ http://127.0.0.1:4173/index.html
 ## 课程提交前还需做的事
 
 1. **TABBIT 过程证据**：在 TABBIT 中实际运行 `prompts/tabbit-research-prompt.md`，保存对话、来源和输出截图；只保存提示词不等于已完成工具调研。
-2. **TRAE 过程证据**：在 TRAE 中按 `prompts/trae-prompts.md` 复现关键开发步骤，保存真实对话、修改记录和预览截图。
-3. **核对企业与地址拼写**：官网中文显示“泰淮区”，英文显示 “Taihuai District”，正式商业使用前需企业确认“秦淮区 / Qinhuai District”。
+2. **核对企业与地址拼写**：官网中文显示“泰淮区”，英文显示 “Taihuai District”，正式商业使用前需企业确认“秦淮区 / Qinhuai District”。
 
 ## 版权与使用边界
 

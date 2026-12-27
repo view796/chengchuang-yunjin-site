@@ -2,3 +2,6 @@
 Thumbs.db
 .preview/
 *.tmp
+.trae-html-share-packages/
+.screenshots/
+qa/trae-process/08-trae-background-check.png
