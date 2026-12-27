@@ -115,8 +115,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const status = inquiryForm.querySelector("[data-form-status]");
     const showStatus = (message) => {
       if (!status) return;
-      status.textContent = message;
       status.classList.add("is-visible");
+      status.textContent = message;
     };
 
     inquiryForm.addEventListener("submit", (event) => {
